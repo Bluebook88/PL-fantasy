@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+venv/
+env/
+.Python
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Selenium / chromedriver / browser drivers
+chromedriver*
+/raw/
+
+# IDE
+.vscode/
+.idea/
+
+# logs, secrets
+*.log
+.env
