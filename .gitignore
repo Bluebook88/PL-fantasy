@@ -13,6 +13,7 @@ Thumbs.db
 # Selenium / chromedriver / browser drivers
 chromedriver*
 /raw/
+/parsed/
 
 # IDE
 .vscode/
